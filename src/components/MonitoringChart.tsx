@@ -50,8 +50,8 @@ export const MonitoringChart: React.FC<MonitoringChartProps> = ({ series, config
           </div>
           <p className="mt-1 text-sm text-slate-600">
             Seguimiento horario de la serie de validación ({series.length} registros). Los puntos en
-            rojo destacan desviaciones superiores al umbral del{' '}
-            {(config.anomaly_pct_threshold * 100).toFixed(0)}%.
+            rojo destacan desviaciones superiores al umbral estadístico P99 (
+            {(config.statistical_p99_pct * 100).toFixed(1)}%).
           </p>
         </div>
 
@@ -170,7 +170,7 @@ export const MonitoringChart: React.FC<MonitoringChartProps> = ({ series, config
                 Eventos atípicos identificados en la serie de muestra
               </div>
               <div className="mt-2 flex flex-wrap gap-2">
-                {anomalias.slice(0, 8).map((ev) => (
+                {anomalias.map((ev) => (
                   <span
                     key={ev.timestamp}
                     className="inline-flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-1 text-xs font-medium text-slate-800 shadow-xs ring-1 ring-red-200"

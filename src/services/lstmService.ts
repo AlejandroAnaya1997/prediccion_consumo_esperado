@@ -1,10 +1,5 @@
 import * as ort from 'onnxruntime-web';
 
-// Configurar rutas WASM hacia el CDN oficial de la versión instalada (1.20.1)
-// y ejecución monohilo para garantizar compatibilidad total en GitHub Pages sin errores 404 ni cabeceras COOP/COEP.
-ort.env.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/';
-ort.env.wasm.numThreads = 1;
-
 export interface ModelConfig {
   model_name: string;
   window_size: number;
@@ -52,15 +47,15 @@ const DEFAULT_CONFIG: ModelConfig = {
   model_name: 'CEO-LSTM-v1',
   window_size: 24,
   anomaly_pct_threshold: 0.15,
-  statistical_p99_pct: 0.05,
-  mae_pct: 0.01,
-  rmse_pct: 0.015,
-  mae_mw: 150.0,
-  rmse_mw: 210.0,
+  statistical_p99_pct: 0.0351,
+  mae_pct: 0.0083,
+  rmse_pct: 0.0112,
+  mae_mw: 122.57,
+  rmse_mw: 165.44,
   epochs: 40,
-  best_epoch: 35,
+  best_epoch: 40,
   dataset: 'AEP_hourly.csv',
-  trained_at: '2026-11-26T00:00:00Z',
+  trained_at: '2026-11-26T16:29:15Z',
 };
 
 let cachedSession: ort.InferenceSession | null = null;
@@ -68,6 +63,15 @@ let cachedConfig: ModelConfig = DEFAULT_CONFIG;
 
 function getModelAssetUrl(filename: string): string {
   return `${import.meta.env.BASE_URL}model/${filename}`;
+}
+
+function configurarEntornoWasm(): void {
+  ort.env.wasm.wasmPaths = new URL(
+    `${import.meta.env.BASE_URL}ort/`,
+    window.location.origin
+  ).href;
+  ort.env.wasm.numThreads = 1;
+  ort.env.wasm.proxy = false;
 }
 
 export async function cargarConfiguracionYSerie(): Promise<{
@@ -86,8 +90,8 @@ export async function cargarConfiguracionYSerie(): Promise<{
       config = { ...DEFAULT_CONFIG, ...parsed };
       cachedConfig = config;
     }
-  } catch {
-    // Se conserva DEFAULT_CONFIG si aún no está disponible
+  } catch (err) {
+    console.error('[LSTM] Error cargando model_config.json:', err);
   }
 
   try {
@@ -100,7 +104,8 @@ export async function cargarConfiguracionYSerie(): Promise<{
         series = parsedSeries;
       }
     }
-  } catch {
+  } catch (err) {
+    console.error('[LSTM] Error cargando sample_series.json:', err);
     series = [];
   }
 
@@ -116,35 +121,40 @@ export async function cargarSesionLSTM(): Promise<{
   }
 
   try {
+    configurarEntornoWasm();
+
     const onnxUrl = getModelAssetUrl('lstm_ceo.onnx');
-    const response = await fetch(onnxUrl, { cache: 'no-cache' });
+    const res = await fetch(onnxUrl, { cache: 'no-cache' });
 
-    if (!response.ok) {
+    if (!res.ok) {
+      console.warn(`[LSTM] No se encontró ${onnxUrl} (HTTP ${res.status}).`);
       return {
         estado: 'faltante',
         mensaje: 'Falta pegar lstm_ceo.onnx en public/model/',
       };
     }
 
-    const contentType = response.headers.get('content-type') || '';
+    const contentType = res.headers.get('content-type') || '';
     if (contentType.includes('text/html')) {
+      console.warn('[LSTM] Respuesta HTML recibida en lugar del binario lstm_ceo.onnx.');
       return {
         estado: 'faltante',
         mensaje: 'Falta pegar lstm_ceo.onnx en public/model/',
       };
     }
 
-    const buffer = await response.arrayBuffer();
-    if (buffer.byteLength < 32) {
+    const modelBytes = new Uint8Array(await res.arrayBuffer());
+    if (modelBytes.byteLength < 32) {
       return {
         estado: 'faltante',
         mensaje: 'Falta pegar lstm_ceo.onnx en public/model/',
       };
     }
 
-    // Verificar que el servidor de desarrollo no haya devuelto index.html como fallback SPA
-    const headerBytes = new Uint8Array(buffer.slice(0, 15));
-    const headerText = new TextDecoder('utf-8', { fatal: false }).decode(headerBytes).trim().toLowerCase();
+    const headerText = new TextDecoder('utf-8', { fatal: false })
+      .decode(modelBytes.subarray(0, 15))
+      .trim()
+      .toLowerCase();
     if (headerText.startsWith('<!doctype') || headerText.startsWith('<html')) {
       return {
         estado: 'faltante',
@@ -152,13 +162,15 @@ export async function cargarSesionLSTM(): Promise<{
       };
     }
 
-    cachedSession = await ort.InferenceSession.create(buffer, {
+    cachedSession = await ort.InferenceSession.create(modelBytes, {
       executionProviders: ['wasm'],
     });
 
     return { estado: 'listo' };
   } catch (err) {
-    const detalle = err instanceof Error ? err.message : 'Error desconocido al inicializar ONNX Runtime';
+    console.error('[LSTM] Error al inicializar onnxruntime-web / lstm_ceo.onnx:', err);
+    const detalle =
+      err instanceof Error ? err.message : 'Error desconocido al inicializar ONNX Runtime';
     return {
       estado: 'error',
       mensaje: `No fue posible inicializar lstm_ceo.onnx: ${detalle}`,
@@ -181,14 +193,17 @@ export async function evaluarSerieConLSTM(
   const lecturasLimpias = lecturas.filter((v) => Number.isFinite(v) && v >= 0);
 
   if (lecturasLimpias.length < 4) {
-    throw new Error('Se requieren al menos 4 lecturas cronológicas válidas para ejecutar el pronóstico LSTM.');
+    throw new Error(
+      'Se requieren al menos 4 lecturas cronológicas válidas para ejecutar el pronóstico LSTM.'
+    );
   }
 
   if (!cachedSession) {
     const carga = await cargarSesionLSTM();
     if (carga.estado !== 'listo' || !cachedSession) {
       throw new Error(
-        'Falta pegar lstm_ceo.onnx en public/model/. Copie el modelo entrenado en Google Colab y recargue la página para ejecutar la inferencia LSTM.'
+        carga.mensaje ||
+          'Falta pegar lstm_ceo.onnx en public/model/. Copie el modelo entrenado en Google Colab y recargue la página.'
       );
     }
   }
