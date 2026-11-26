@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  base: '/predicion-consumo-esperado/',
+  base: '/prediccion_consumo_esperado/',
   plugins: [react(), tailwindcss()],
   optimizeDeps: {
     exclude: ['onnxruntime-web'],
