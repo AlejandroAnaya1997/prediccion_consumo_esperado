@@ -1,0 +1,14 @@
+{
+  "model_name": "CEO-LSTM-v1",
+  "window_size": 24,
+  "anomaly_pct_threshold": 0.15,
+  "statistical_p99_pct": 0.0351,
+  "mae_pct": 0.0083,
+  "rmse_pct": 0.0112,
+  "mae_mw": 122.57,
+  "rmse_mw": 165.44,
+  "epochs": 40,
+  "best_epoch": 40,
+  "dataset": "AEP_hourly.csv",
+  "trained_at": "2026-11-26T16:29:15Z"
+}

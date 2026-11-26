@@ -1,0 +1,1178 @@
+[
+  {
+    "timestamp": "2018-04-21 13:00",
+    "actual": 12896.0,
+    "predicted": 12986.99,
+    "deviation_pct": 0.007,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 14:00",
+    "actual": 12535.0,
+    "predicted": 12577.83,
+    "deviation_pct": 0.0034,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 15:00",
+    "actual": 12386.0,
+    "predicted": 12319.06,
+    "deviation_pct": 0.0054,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 16:00",
+    "actual": 12246.0,
+    "predicted": 12387.08,
+    "deviation_pct": 0.0114,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 17:00",
+    "actual": 12254.0,
+    "predicted": 12350.71,
+    "deviation_pct": 0.0078,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 18:00",
+    "actual": 12392.0,
+    "predicted": 12559.1,
+    "deviation_pct": 0.0133,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 19:00",
+    "actual": 12335.0,
+    "predicted": 12892.49,
+    "deviation_pct": 0.0432,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-21 20:00",
+    "actual": 12295.0,
+    "predicted": 12389.17,
+    "deviation_pct": 0.0076,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 21:00",
+    "actual": 12796.0,
+    "predicted": 12371.72,
+    "deviation_pct": 0.0343,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 22:00",
+    "actual": 12759.0,
+    "predicted": 12913.81,
+    "deviation_pct": 0.012,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-21 23:00",
+    "actual": 12300.0,
+    "predicted": 12393.64,
+    "deviation_pct": 0.0076,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 00:00",
+    "actual": 11782.0,
+    "predicted": 11807.16,
+    "deviation_pct": 0.0021,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 01:00",
+    "actual": 11264.0,
+    "predicted": 11471.49,
+    "deviation_pct": 0.0181,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 02:00",
+    "actual": 11000.0,
+    "predicted": 10990.68,
+    "deviation_pct": 0.0008,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 03:00",
+    "actual": 10991.0,
+    "predicted": 10808.55,
+    "deviation_pct": 0.0169,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 04:00",
+    "actual": 11039.0,
+    "predicted": 10951.6,
+    "deviation_pct": 0.008,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 05:00",
+    "actual": 11099.0,
+    "predicted": 11162.13,
+    "deviation_pct": 0.0057,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 06:00",
+    "actual": 11515.0,
+    "predicted": 11400.16,
+    "deviation_pct": 0.0101,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 07:00",
+    "actual": 11747.0,
+    "predicted": 12251.52,
+    "deviation_pct": 0.0412,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-22 08:00",
+    "actual": 12194.0,
+    "predicted": 12030.33,
+    "deviation_pct": 0.0136,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 09:00",
+    "actual": 12571.0,
+    "predicted": 12537.42,
+    "deviation_pct": 0.0027,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 10:00",
+    "actual": 12681.0,
+    "predicted": 12653.17,
+    "deviation_pct": 0.0022,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 11:00",
+    "actual": 12436.0,
+    "predicted": 12521.39,
+    "deviation_pct": 0.0068,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 12:00",
+    "actual": 12214.0,
+    "predicted": 12102.55,
+    "deviation_pct": 0.0092,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 13:00",
+    "actual": 12124.0,
+    "predicted": 11960.13,
+    "deviation_pct": 0.0137,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 14:00",
+    "actual": 12008.0,
+    "predicted": 11975.01,
+    "deviation_pct": 0.0028,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 15:00",
+    "actual": 11928.0,
+    "predicted": 11896.55,
+    "deviation_pct": 0.0026,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 16:00",
+    "actual": 11950.0,
+    "predicted": 11906.76,
+    "deviation_pct": 0.0036,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 17:00",
+    "actual": 11868.0,
+    "predicted": 12086.39,
+    "deviation_pct": 0.0181,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 18:00",
+    "actual": 12007.0,
+    "predicted": 11992.79,
+    "deviation_pct": 0.0012,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 19:00",
+    "actual": 12053.0,
+    "predicted": 12369.43,
+    "deviation_pct": 0.0256,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 20:00",
+    "actual": 12245.0,
+    "predicted": 12251.86,
+    "deviation_pct": 0.0006,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 21:00",
+    "actual": 12874.0,
+    "predicted": 12424.39,
+    "deviation_pct": 0.0362,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-22 22:00",
+    "actual": 12923.0,
+    "predicted": 12742.26,
+    "deviation_pct": 0.0142,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-22 23:00",
+    "actual": 12271.0,
+    "predicted": 12486.24,
+    "deviation_pct": 0.0172,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 00:00",
+    "actual": 11668.0,
+    "predicted": 11575.25,
+    "deviation_pct": 0.008,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 01:00",
+    "actual": 11310.0,
+    "predicted": 11263.43,
+    "deviation_pct": 0.0041,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 02:00",
+    "actual": 11073.0,
+    "predicted": 11049.88,
+    "deviation_pct": 0.0021,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 03:00",
+    "actual": 11060.0,
+    "predicted": 10908.18,
+    "deviation_pct": 0.0139,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 04:00",
+    "actual": 11066.0,
+    "predicted": 11102.91,
+    "deviation_pct": 0.0033,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 05:00",
+    "actual": 11282.0,
+    "predicted": 11273.03,
+    "deviation_pct": 0.0008,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 06:00",
+    "actual": 12199.0,
+    "predicted": 11858.04,
+    "deviation_pct": 0.0288,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 07:00",
+    "actual": 13501.0,
+    "predicted": 13464.04,
+    "deviation_pct": 0.0027,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 08:00",
+    "actual": 14066.0,
+    "predicted": 13972.41,
+    "deviation_pct": 0.0067,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 09:00",
+    "actual": 14086.0,
+    "predicted": 14047.35,
+    "deviation_pct": 0.0028,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 10:00",
+    "actual": 14033.0,
+    "predicted": 14010.17,
+    "deviation_pct": 0.0016,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 11:00",
+    "actual": 14004.0,
+    "predicted": 13933.58,
+    "deviation_pct": 0.0051,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 12:00",
+    "actual": 13971.0,
+    "predicted": 13882.25,
+    "deviation_pct": 0.0064,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 13:00",
+    "actual": 13931.0,
+    "predicted": 13877.36,
+    "deviation_pct": 0.0039,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 14:00",
+    "actual": 13947.0,
+    "predicted": 13850.2,
+    "deviation_pct": 0.007,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 15:00",
+    "actual": 13832.0,
+    "predicted": 13910.53,
+    "deviation_pct": 0.0056,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 16:00",
+    "actual": 13723.0,
+    "predicted": 13726.91,
+    "deviation_pct": 0.0003,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 17:00",
+    "actual": 13720.0,
+    "predicted": 13632.49,
+    "deviation_pct": 0.0064,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 18:00",
+    "actual": 13749.0,
+    "predicted": 13742.76,
+    "deviation_pct": 0.0005,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 19:00",
+    "actual": 13841.0,
+    "predicted": 13935.39,
+    "deviation_pct": 0.0068,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 20:00",
+    "actual": 13908.0,
+    "predicted": 14114.75,
+    "deviation_pct": 0.0146,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 21:00",
+    "actual": 14199.0,
+    "predicted": 13973.29,
+    "deviation_pct": 0.0162,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 22:00",
+    "actual": 13886.0,
+    "predicted": 13907.25,
+    "deviation_pct": 0.0015,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-23 23:00",
+    "actual": 13152.0,
+    "predicted": 13129.15,
+    "deviation_pct": 0.0017,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 00:00",
+    "actual": 12380.0,
+    "predicted": 12329.53,
+    "deviation_pct": 0.0041,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 01:00",
+    "actual": 10158.0,
+    "predicted": 11849.83,
+    "deviation_pct": 0.1428,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-24 02:00",
+    "actual": 9929.0,
+    "predicted": 9581.37,
+    "deviation_pct": 0.0363,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-24 03:00",
+    "actual": 9824.0,
+    "predicted": 9592.64,
+    "deviation_pct": 0.0241,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 04:00",
+    "actual": 9815.0,
+    "predicted": 9725.57,
+    "deviation_pct": 0.0092,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 05:00",
+    "actual": 10088.0,
+    "predicted": 9931.39,
+    "deviation_pct": 0.0158,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 06:00",
+    "actual": 10692.0,
+    "predicted": 10923.3,
+    "deviation_pct": 0.0212,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 07:00",
+    "actual": 11791.0,
+    "predicted": 11845.39,
+    "deviation_pct": 0.0046,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 08:00",
+    "actual": 12372.0,
+    "predicted": 12599.48,
+    "deviation_pct": 0.0181,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 09:00",
+    "actual": 12581.0,
+    "predicted": 12669.34,
+    "deviation_pct": 0.007,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 10:00",
+    "actual": 12625.0,
+    "predicted": 12840.38,
+    "deviation_pct": 0.0168,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 11:00",
+    "actual": 12599.0,
+    "predicted": 12801.68,
+    "deviation_pct": 0.0158,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 12:00",
+    "actual": 12609.0,
+    "predicted": 12652.33,
+    "deviation_pct": 0.0034,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 13:00",
+    "actual": 12427.0,
+    "predicted": 12635.04,
+    "deviation_pct": 0.0165,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 14:00",
+    "actual": 12363.0,
+    "predicted": 12374.09,
+    "deviation_pct": 0.0009,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 15:00",
+    "actual": 12232.0,
+    "predicted": 12280.82,
+    "deviation_pct": 0.004,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 16:00",
+    "actual": 12111.0,
+    "predicted": 12128.43,
+    "deviation_pct": 0.0014,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 17:00",
+    "actual": 12130.0,
+    "predicted": 12070.69,
+    "deviation_pct": 0.0049,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 18:00",
+    "actual": 12074.0,
+    "predicted": 12274.91,
+    "deviation_pct": 0.0164,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 19:00",
+    "actual": 12089.0,
+    "predicted": 12100.76,
+    "deviation_pct": 0.001,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 20:00",
+    "actual": 12195.0,
+    "predicted": 12349.12,
+    "deviation_pct": 0.0125,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 21:00",
+    "actual": 12427.0,
+    "predicted": 12473.01,
+    "deviation_pct": 0.0037,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 22:00",
+    "actual": 12357.0,
+    "predicted": 12464.34,
+    "deviation_pct": 0.0086,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-24 23:00",
+    "actual": 11502.0,
+    "predicted": 11920.06,
+    "deviation_pct": 0.0351,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 00:00",
+    "actual": 10815.0,
+    "predicted": 10527.45,
+    "deviation_pct": 0.0273,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 01:00",
+    "actual": 11979.0,
+    "predicted": 10288.97,
+    "deviation_pct": 0.1643,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-25 02:00",
+    "actual": 11585.0,
+    "predicted": 12720.25,
+    "deviation_pct": 0.0892,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-25 03:00",
+    "actual": 11425.0,
+    "predicted": 11593.72,
+    "deviation_pct": 0.0146,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 04:00",
+    "actual": 11462.0,
+    "predicted": 11445.91,
+    "deviation_pct": 0.0014,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 05:00",
+    "actual": 11664.0,
+    "predicted": 11707.44,
+    "deviation_pct": 0.0037,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 06:00",
+    "actual": 12438.0,
+    "predicted": 11884.28,
+    "deviation_pct": 0.0466,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-25 07:00",
+    "actual": 13677.0,
+    "predicted": 13349.64,
+    "deviation_pct": 0.0245,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 08:00",
+    "actual": 14195.0,
+    "predicted": 14513.18,
+    "deviation_pct": 0.0219,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 09:00",
+    "actual": 14346.0,
+    "predicted": 14457.45,
+    "deviation_pct": 0.0077,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 10:00",
+    "actual": 14269.0,
+    "predicted": 14409.0,
+    "deviation_pct": 0.0097,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 11:00",
+    "actual": 14311.0,
+    "predicted": 14218.48,
+    "deviation_pct": 0.0065,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 12:00",
+    "actual": 14239.0,
+    "predicted": 14292.86,
+    "deviation_pct": 0.0038,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 13:00",
+    "actual": 14044.0,
+    "predicted": 14211.53,
+    "deviation_pct": 0.0118,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 14:00",
+    "actual": 14040.0,
+    "predicted": 13937.25,
+    "deviation_pct": 0.0074,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 15:00",
+    "actual": 13892.0,
+    "predicted": 14059.19,
+    "deviation_pct": 0.0119,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 16:00",
+    "actual": 13814.0,
+    "predicted": 13836.97,
+    "deviation_pct": 0.0017,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 17:00",
+    "actual": 13688.0,
+    "predicted": 13847.7,
+    "deviation_pct": 0.0115,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 18:00",
+    "actual": 13556.0,
+    "predicted": 13715.97,
+    "deviation_pct": 0.0117,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 19:00",
+    "actual": 13459.0,
+    "predicted": 13620.35,
+    "deviation_pct": 0.0118,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 20:00",
+    "actual": 13508.0,
+    "predicted": 13582.01,
+    "deviation_pct": 0.0054,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 21:00",
+    "actual": 13888.0,
+    "predicted": 13560.32,
+    "deviation_pct": 0.0242,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 22:00",
+    "actual": 13956.0,
+    "predicted": 14124.2,
+    "deviation_pct": 0.0119,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-25 23:00",
+    "actual": 13142.0,
+    "predicted": 13808.8,
+    "deviation_pct": 0.0483,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2018-04-26 00:00",
+    "actual": 12390.0,
+    "predicted": 12270.3,
+    "deviation_pct": 0.0098,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 01:00",
+    "actual": 11939.0,
+    "predicted": 11789.41,
+    "deviation_pct": 0.0127,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 02:00",
+    "actual": 11639.0,
+    "predicted": 11625.73,
+    "deviation_pct": 0.0011,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 03:00",
+    "actual": 11608.0,
+    "predicted": 11465.72,
+    "deviation_pct": 0.0124,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 04:00",
+    "actual": 11653.0,
+    "predicted": 11648.46,
+    "deviation_pct": 0.0004,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 05:00",
+    "actual": 11890.0,
+    "predicted": 11891.59,
+    "deviation_pct": 0.0001,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 06:00",
+    "actual": 12712.0,
+    "predicted": 12471.07,
+    "deviation_pct": 0.0193,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 07:00",
+    "actual": 13843.0,
+    "predicted": 13970.87,
+    "deviation_pct": 0.0092,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 08:00",
+    "actual": 14375.0,
+    "predicted": 14439.63,
+    "deviation_pct": 0.0045,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 09:00",
+    "actual": 14294.0,
+    "predicted": 14539.57,
+    "deviation_pct": 0.0169,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 10:00",
+    "actual": 14154.0,
+    "predicted": 14170.14,
+    "deviation_pct": 0.0011,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 11:00",
+    "actual": 13972.0,
+    "predicted": 14002.94,
+    "deviation_pct": 0.0022,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 12:00",
+    "actual": 13804.0,
+    "predicted": 13771.05,
+    "deviation_pct": 0.0024,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 13:00",
+    "actual": 13706.0,
+    "predicted": 13638.93,
+    "deviation_pct": 0.0049,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 14:00",
+    "actual": 13709.0,
+    "predicted": 13576.73,
+    "deviation_pct": 0.0097,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 15:00",
+    "actual": 13588.0,
+    "predicted": 13666.59,
+    "deviation_pct": 0.0058,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 16:00",
+    "actual": 13329.0,
+    "predicted": 13562.36,
+    "deviation_pct": 0.0172,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 17:00",
+    "actual": 13271.0,
+    "predicted": 13266.1,
+    "deviation_pct": 0.0004,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 18:00",
+    "actual": 13206.0,
+    "predicted": 13354.79,
+    "deviation_pct": 0.0111,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 19:00",
+    "actual": 13188.0,
+    "predicted": 13318.12,
+    "deviation_pct": 0.0098,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 20:00",
+    "actual": 13319.0,
+    "predicted": 13457.98,
+    "deviation_pct": 0.0103,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 21:00",
+    "actual": 13658.0,
+    "predicted": 13527.52,
+    "deviation_pct": 0.0096,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 22:00",
+    "actual": 13637.0,
+    "predicted": 13400.37,
+    "deviation_pct": 0.0177,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-26 23:00",
+    "actual": 12903.0,
+    "predicted": 13067.5,
+    "deviation_pct": 0.0126,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 00:00",
+    "actual": 12019.0,
+    "predicted": 12059.91,
+    "deviation_pct": 0.0034,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 01:00",
+    "actual": 11587.0,
+    "predicted": 11444.45,
+    "deviation_pct": 0.0125,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 02:00",
+    "actual": 11361.0,
+    "predicted": 11283.83,
+    "deviation_pct": 0.0068,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 03:00",
+    "actual": 11264.0,
+    "predicted": 11213.77,
+    "deviation_pct": 0.0045,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 04:00",
+    "actual": 11259.0,
+    "predicted": 11273.39,
+    "deviation_pct": 0.0013,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 05:00",
+    "actual": 11572.0,
+    "predicted": 11439.22,
+    "deviation_pct": 0.0116,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 06:00",
+    "actual": 12378.0,
+    "predicted": 12256.32,
+    "deviation_pct": 0.0099,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 07:00",
+    "actual": 13510.0,
+    "predicted": 13562.52,
+    "deviation_pct": 0.0039,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 08:00",
+    "actual": 13977.0,
+    "predicted": 14002.9,
+    "deviation_pct": 0.0018,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 09:00",
+    "actual": 14132.0,
+    "predicted": 14060.3,
+    "deviation_pct": 0.0051,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 10:00",
+    "actual": 14068.0,
+    "predicted": 14153.59,
+    "deviation_pct": 0.006,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 11:00",
+    "actual": 14116.0,
+    "predicted": 13998.35,
+    "deviation_pct": 0.0084,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 12:00",
+    "actual": 13994.0,
+    "predicted": 14048.18,
+    "deviation_pct": 0.0039,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 13:00",
+    "actual": 13961.0,
+    "predicted": 13833.96,
+    "deviation_pct": 0.0092,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 14:00",
+    "actual": 13822.0,
+    "predicted": 13828.93,
+    "deviation_pct": 0.0005,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 15:00",
+    "actual": 13671.0,
+    "predicted": 13694.42,
+    "deviation_pct": 0.0017,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 16:00",
+    "actual": 13413.0,
+    "predicted": 13558.45,
+    "deviation_pct": 0.0107,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 17:00",
+    "actual": 13300.0,
+    "predicted": 13310.62,
+    "deviation_pct": 0.0008,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 18:00",
+    "actual": 13161.0,
+    "predicted": 13338.23,
+    "deviation_pct": 0.0133,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 19:00",
+    "actual": 12934.0,
+    "predicted": 13219.54,
+    "deviation_pct": 0.0216,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 20:00",
+    "actual": 12817.0,
+    "predicted": 13030.45,
+    "deviation_pct": 0.0164,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 21:00",
+    "actual": 13194.0,
+    "predicted": 12994.17,
+    "deviation_pct": 0.0154,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 22:00",
+    "actual": 13062.0,
+    "predicted": 13048.84,
+    "deviation_pct": 0.001,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-27 23:00",
+    "actual": 12564.0,
+    "predicted": 12376.71,
+    "deviation_pct": 0.0151,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 00:00",
+    "actual": 11850.0,
+    "predicted": 11800.43,
+    "deviation_pct": 0.0042,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 01:00",
+    "actual": 11374.0,
+    "predicted": 11335.85,
+    "deviation_pct": 0.0034,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 02:00",
+    "actual": 11004.0,
+    "predicted": 11067.39,
+    "deviation_pct": 0.0057,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 03:00",
+    "actual": 10905.0,
+    "predicted": 10825.43,
+    "deviation_pct": 0.0074,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 04:00",
+    "actual": 10963.0,
+    "predicted": 10885.56,
+    "deviation_pct": 0.0071,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 05:00",
+    "actual": 11126.0,
+    "predicted": 11099.29,
+    "deviation_pct": 0.0024,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 06:00",
+    "actual": 11459.0,
+    "predicted": 11498.02,
+    "deviation_pct": 0.0034,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 07:00",
+    "actual": 11910.0,
+    "predicted": 12064.1,
+    "deviation_pct": 0.0128,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 08:00",
+    "actual": 12377.0,
+    "predicted": 12456.52,
+    "deviation_pct": 0.0064,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 09:00",
+    "actual": 12803.0,
+    "predicted": 12697.56,
+    "deviation_pct": 0.0083,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 10:00",
+    "actual": 13013.0,
+    "predicted": 12981.38,
+    "deviation_pct": 0.0024,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 11:00",
+    "actual": 13035.0,
+    "predicted": 13020.96,
+    "deviation_pct": 0.0011,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2018-04-28 12:00",
+    "actual": 12866.0,
+    "predicted": 12923.99,
+    "deviation_pct": 0.0045,
+    "is_anomaly": false
+  }
+]

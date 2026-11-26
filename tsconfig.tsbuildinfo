@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/excelaudittab.tsx","./src/components/header.tsx","./src/components/kpicards.tsx","./src/components/monitoringchart.tsx","./src/components/ocraudittab.tsx","./src/services/excelservice.ts","./src/services/lstmservice.ts","./src/services/ocrservice.ts"],"version":"5.6.3"}
